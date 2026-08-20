@@ -1,0 +1,6 @@
+finding,classification,source,confidence,notes
+Dataset includes 1011 labeled Bitcoin addresses.,OBSERVED,btc_battle_addresses.csv,HIGH,Directly observed in repository dataset.
+"Agencies present in label field: ['FSB', 'GRU', 'SVR'].",DERIVED,Label normalization from btc_battle_addresses.csv,HIGH,Derived by standardizing label strings.
+Absence of transaction-edge data prevents direct reconstruction of on-chain fund flows from repository alone.,OBSERVED,Repository inventory,HIGH,No explicit tx input/output dataset detected in cloned files.
+Attribution expansion beyond direct seeds can grow quickly but may include addresses without independent support.,INFERRED,Attribution propagation experiment,MEDIUM,Depends on seed evidence quality and graph coverage.
+Links to mixers or Conti mentioned in paper cannot be independently validated from address-list-only repository snapshot.,EXTERNAL_ATTRIBUTION,arXiv abstract and README context,MEDIUM,Requires additional transaction/labeled-entity data not included here.

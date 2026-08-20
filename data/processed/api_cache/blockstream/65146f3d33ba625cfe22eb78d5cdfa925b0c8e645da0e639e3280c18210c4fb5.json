@@ -1,0 +1,1 @@
+{"url": "https://api.coingecko.com/api/v3/simple/price?ids=bitcoin&vs_currencies=usd", "provider": "blockstream", "fetched_at_utc": "2026-08-20T00:20:05.865556+00:00", "data": {"bitcoin": {"usd": 69638}}}
