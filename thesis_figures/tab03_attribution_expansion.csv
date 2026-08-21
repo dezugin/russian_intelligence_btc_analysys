@@ -1,0 +1,6 @@
+strategy,seed_addresses,expanded_addresses,new_addresses_added,percentage_growth,addresses_with_independent_support,addresses_without_independent_support
+seed_only,0,0,0,0.0,0,0
+common_input_ownership,0,0,0,0.0,0,0
+one_hop_transactional,0,0,0,0.0,0,0
+two_hop_transactional,0,0,0,0.0,0,0
+published_cluster_membership,0,0,0,0.0,0,0
