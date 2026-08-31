@@ -1,0 +1,7 @@
+algorithm,community_typology,track_count
+infomap,mixed_or_uncertain,26
+infomap,transient_laundering_path,62
+leiden,mixed_or_uncertain,12
+leiden,transient_laundering_path,59
+louvain,mixed_or_uncertain,12
+louvain,transient_laundering_path,58

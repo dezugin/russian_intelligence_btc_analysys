@@ -1,0 +1,8 @@
+metric,value
+addresses_enriched,855.0
+median_lifespan_days,0.0
+p90_lifespan_days,0.1421
+median_inter_tx_hours,0.0
+addresses_with_burst_windows,296.0
+addresses_without_burst_windows,559.0
+max_burst_total_txs,211.0

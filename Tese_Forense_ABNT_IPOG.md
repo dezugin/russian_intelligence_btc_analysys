@@ -49,7 +49,7 @@ Aplicar um protocolo reprodutível de blockchain forensics para examinar relaç�
 
 Em termos acadêmicos, o trabalho contribui para o debate de atribuição em ciberconflitos sob perspectiva probabilística e multicamadas. Em termos práticos, oferece um fluxo de análise com reprodutibilidade, exportação de evidências e linguagem adequada para interoperabilidade entre equipes técnicas, inteligência financeira, resposta a incidentes e suporte jurídico.
 
-## 2. Referencial teórico e documental
+## 2. Desenvolvimento
 
 ### 2.1 Atribuição em cibersegurança como problema de incerteza
 
@@ -67,7 +67,7 @@ A atuação do Treasury/OFAC reforça que ativos virtuais integram o escopo de m
 
 O repositório _btc-battle_ informa explicitamente o escopo da base de endereços e o vínculo com artigo acadêmico aceito na IEEE ICBC 2025. A presente tese utiliza essa base como ponto de partida e expande a observabilidade por enriquecimento transacional público, mantendo separação entre: (a) dado rotulado de origem; (b) derivação computacional própria; (c) interpretação analítica.
 
-## 3. Metodologia
+### 2.2 Metodologia
 
 ### 3.1 Tipo de pesquisa
 
@@ -108,7 +108,7 @@ Esse modelo limita inferências fortes a casos com convergência de múltiplos i
 3. Falta de metadados off-chain impede confirmação plena de comando e controle.
 4. Ausência de expansão adicional em heurísticas pode refletir conservadorismo dos parâmetros.
 
-## 4. Base de dados e caracterização inicial
+### 2.3 Base de dados e caracterização inicial
 
 ### 4.1 Escopo quantitativo
 
@@ -123,7 +123,7 @@ A concentração de rotulagem em GRU não deve ser interpretada, isoladamente, c
 
 ![Figura 1 – Distribuição de endereços por agência](thesis_figures/fig01_agencias_enderecos.png)
 
-## 5. Resultados de fluxo financeiro
+### 2.4 Resultados de fluxo financeiro
 
 ### 5.1 Escala total observada
 
@@ -164,7 +164,7 @@ Tabela 1 – Top 5 meses por USD no tempo da transação.
 | 2021-11 |       854.172 |               888.204 | 1.275.458.767 |
 | 2020-02 |       753.162 |             5.706.872 | 8.195.054.875 |
 
-## 6. Resultados estruturais de rede
+### 2.5 Resultados estruturais de rede
 
 ### 6.1 Centralidade e concentração
 
@@ -208,7 +208,7 @@ Tabela 3 – Maiores valores de betweenness (amostra dos 10 primeiros).
 
 PageRank alto aponta nós frequentemente “referenciados” no fluxo global da rede. Betweenness alto indica potencial de ponte entre subconjuntos. Em linguagem de inteligência, esses nós podem representar melhores candidatos para: (i) monitoramento prioritário, (ii) correlação com infraestrutura externa, (iii) enriquecimento investigativo com fontes adicionais.
 
-## 7. Análise de emissores, receptores e intermediação
+### 2.6 Análise de emissores, receptores e intermediação
 
 ### 7.1 Top emissores por valor atual em USD
 
@@ -228,7 +228,7 @@ A semelhança de magnitude entre principais emissores e receptores reforça a hi
 
 Como o dataset é fortemente concentrado em GRU, a leitura agência→agência deve ser tratada como tendência do recorte, não como fotografia exaustiva do ecossistema russo. Ainda assim, o heatmap ajuda a visualizar direcionalidade agregada e possíveis corredores de fluxo.
 
-## 8. Expansão atributiva e implicações
+### 2.7 Expansão atributiva e implicações
 
 ### 8.1 Resultado das estratégias de expansão
 
@@ -246,7 +246,7 @@ No recorte atual, as estratégias de expansão registraram crescimento nulo:
 
 O resultado não invalida o estudo. Ele indica, principalmente, que o pipeline foi conservador na ampliação de escopo e evitou crescimento automático sem suporte independente. Em ambiente pericial, esse comportamento pode ser desejável para reduzir risco de falso positivo e encadeamentos artificiais.
 
-## 9. Discussão integrada
+### 2.8 Discussão integrada
 
 ### 9.1 O que os dados mostram com alta confiança
 
@@ -265,35 +265,35 @@ O resultado não invalida o estudo. Ele indica, principalmente, que o pipeline f
 
 A convergência entre (i) contexto institucional documentado, (ii) rastros financeiros públicos e (iii) padrões de rede fortalece a utilidade de inteligência do método. Contudo, apenas a convergência não transforma correlação em prova jurídica plena. Esse ponto é central para conformidade metodológica e para evitar conclusões categóricas indevidas.
 
-## 10. Conclusões
+### 2.9 Síntese conclusiva parcial
 
-### 10.1 Resposta ao problema de pesquisa
+#### 2.9.1 Resposta ao problema de pesquisa
 
 A análise confirma que blockchain forensics pode produzir inferências operacionais consistentes para priorização investigativa, desde que a interpretação seja graduada por níveis de evidência e associada a limites explícitos. Portanto, a resposta é positiva em termos de utilidade analítica e negativa quanto a pretensão de certeza total sem dados externos complementares.
 
-### 10.2 Principais contribuições
+#### 2.9.2 Principais contribuições
 
 1. Protocolo reprodutível com outputs auditáveis.
 2. Integração entre visão estrutural de rede e materialidade econômica.
 3. Distinção prática entre valor histórico e valor atual em USD.
 4. Estrutura de governança epistemológica para evitar sobreatribuição.
 
-### 10.3 Implicações para prática forense
+#### 2.9.3 Implicações para prática forense
 
 Para SOCs, CERTs, equipes de threat intel e unidades de compliance, o estudo sugere adoção de duas trilhas simultâneas: (i) monitoramento de nós centrais/intermediários; (ii) revisão periódica de materialidade financeira por contexto temporal de preço. A abordagem aumenta eficiência de triagem e reduz ruído analítico.
 
-### 10.4 Trabalhos futuros
+#### 2.9.4 Trabalhos futuros
 
 1. Inserir dados de exchanges, sanções e IOCs adicionais para correlação.
 2. Aplicar modelos probabilísticos de confiança atributiva.
 3. Expandir análise para múltiplos ativos e redes (cross-chain).
 4. Avaliar robustez frente a estratégias modernas de ofuscação.
 
-## 11. Considerações éticas, legais e de compliance
+### 2.10 Considerações éticas, legais e de compliance
 
 Este estudo não realiza doxxing, não publica identidade pessoal e não imputa culpabilidade penal. O foco é técnico-científico, com base em dados públicos e documentação aberta. Qualquer aplicação operacional deve observar devido processo, legislação de proteção de dados, cooperação internacional e critérios formais de cadeia de custódia digital.
 
-## 12. Reprodutibilidade e artefatos
+### 2.11 Reprodutibilidade e artefatos
 
 ### 12.1 Artefatos principais
 
@@ -311,7 +311,7 @@ Este estudo não realiza doxxing, não publica identidade pessoal e não imputa 
 
 - https://github.com/dezugin/russian_intelligence_btc_analysys
 
-## 13. Análises complementares orientadas por inteligência (Seções 16, 17, 20.1 e 20.2 do pipeline)
+### 2.12 Análises complementares orientadas por inteligência (Seções 16, 17, 20.1 e 20.2 do pipeline)
 
 Esta seção consolida resultados avançados do notebook para reforçar a interpretação pericial com foco em quatro eixos: relações com ecossistema ransomware/Conti, telemetria OP_RETURN, atribuição pública com inteligência aberta e pivoteamento mixer→Conti. O objetivo é explicitar, de forma auditável, o que foi observado, o que foi derivado e quais limites permanecem.
 
@@ -383,7 +383,9 @@ Fonte: `results/paper_table_201_attribution_summary.csv`.
 
 No pivoteamento 20.2, foram aplicadas ampliações de escopo e retentativas seletivas para falhas transitórias de API. Ainda assim, a interseção mixer→Conti permaneceu nula, com ausência de novos hits após recuperação.
 
-Tabela 7 – Sobreposição e retentativas no pivot mixer→Conti.
+Tabela 7 – Sobreposição e retenta
+
+tivas no pivot mixer→Conti.
 
 | Indicador                                                                          |       Valor |
 | ---------------------------------------------------------------------------------- | ----------: |
@@ -398,14 +400,197 @@ Fontes: `results/paper_table_conti_overlap_summary.csv` e `results/paper_table_m
 
 **Síntese pericial do eixo 20.2:** a ausência de ligação direta observável, mesmo após endurecimento operacional (widening + retry), fortalece a robustez negativa do resultado no escopo atual. Em termos metodológicos, é preferível reportar “não evidenciado no recorte” a forçar encadeamentos especulativos.
 
+### 2.13 Enriquecimento temporal e semântica transacional
+
+Esta seção amplia a capacidade interpretativa do pipeline em duas dimensões complementares. A primeira incorpora dinâmica temporal (primeiro/último avistamento, janela ativa, ritmo entre transações, bursts e fases de campanha). A segunda substitui leitura puramente volumétrica por classes comportamentais de arestas (funding, peeling chain, consolidation, fan-out, fan-in e pass-through), permitindo leitura operacional mais próxima de padrões de movimentação.
+
+### 14.1 Enriquecimento temporal: ciclo de vida, cadência e fases
+
+O módulo temporal foi estruturado para cada endereço do contexto enriquecido, com cálculo de: **first seen**, **last seen**, **lifespan ativo em dias**, intervalos intertransacionais e janelas de burst por atividade diária. Em nível agregado, foi aplicada segmentação de fases de campanha por série diária com z-score móvel (14 dias), distinguindo baseline, escalation e peak campaign.
+
+Tabela 8 – Resumo do enriquecimento temporal por endereço.
+
+| Métrica                                        |  Valor |
+| ---------------------------------------------- | -----: |
+| Endereços com enriquecimento temporal          |    855 |
+| Mediana de lifespan ativo (dias)               |    0,0 |
+| Percentil 90 de lifespan ativo (dias)          | 0,1421 |
+| Mediana do intervalo intertransacional (horas) |    0,0 |
+| Endereços com ao menos uma janela de burst     |    296 |
+| Endereços sem janela de burst                  |    559 |
+| Maior burst observado (transações na janela)   |    211 |
+
+Fonte: `results/paper_table_temporal_summary.csv`.
+
+Tabela 9 – Distribuição do tempo operacional por endereço.
+
+| Classe de tempo operacional | Endereços | % dos endereços |
+| --------------------------- | --------: | --------------: |
+| unknown                     |       555 |           64,91 |
+| very_high                   |       278 |           32,51 |
+| very_low                    |        11 |            1,29 |
+| high                        |         5 |            0,58 |
+| medium                      |         4 |            0,47 |
+| low                         |         2 |            0,23 |
+
+Fonte: `results/paper_table_temporal_tempo_distribution.csv`.
+
+Tabela 10 – Síntese de fases de campanha na série diária.
+
+| Fase          | Janelas | Dias totais | Transações totais | % dos dias | % das transações |
+| ------------- | ------: | ----------: | ----------------: | ---------: | ---------------: |
+| baseline      |     101 |        2188 |               185 |      94,92 |             4,52 |
+| escalation    |      38 |          40 |               145 |       1,74 |             3,54 |
+| peak_campaign |      75 |          77 |              3765 |       3,34 |            91,94 |
+
+Fonte: `results/paper_table_campaign_phase_summary.csv`.
+
+![Figura 12 – Distribuição de lifespan por endereço](results/paper_figures/fig_temporal_lifespan_distribution.png)
+
+![Figura 13 – Perfil agregado de tempo operacional](results/paper_figures/fig_temporal_operational_tempo_profile.png)
+
+![Figura 14 – Mapa de intensidade de bursts](results/paper_figures/fig_temporal_burst_intensity_map.png)
+
+![Figura 15 – Timeline de fases de campanha](results/paper_figures/fig_temporal_campaign_phases_timeline.png)
+
+**Interpretação temporal:** o recorte apresenta longos trechos de baseline com picos curtos e intensos, concentrando a maior parte das transações em poucos períodos (peak campaign). Esse padrão é compatível com dinâmica operacional orientada a janelas de execução, e não com atividade homogênea contínua.
+
+### 14.2 Semântica transacional: da aresta financeira ao padrão comportamental
+
+A camada de semântica transacional foi aplicada sobre arestas enriquecidas e classificada por heurísticas auditáveis: financiamento inicial de destino (funding), distribuição para múltiplos destinos (fan-out), convergência de múltiplas origens (fan-in), consolidação por destino, passagem rápida por carteira intermediária (pass-through) e padrão de cadeia de peeling (peeling chain). O objetivo não é afirmar intenção criminal, mas estruturar tipologias de comportamento para priorização investigativa.
+
+Tabela 11 – Distribuição das classes semânticas de arestas.
+
+| Classe semântica | Arestas | % das arestas | Volume total (BTC) | Mediana por aresta (sats) |
+| ---------------- | ------: | ------------: | -----------------: | ------------------------: |
+| fan_out          |   10234 |         89,11 |       159,36193669 |                     687,0 |
+| pass_through     |     596 |          5,19 |        11,09491021 |                  635317,0 |
+| funding          |     278 |          2,42 |       610,93952129 |                 2009550,0 |
+| fan_in           |     178 |          1,55 |         0,06204970 |                    4920,0 |
+| consolidation    |     100 |          0,87 |        23,63355074 |                  564120,5 |
+| peeling_chain    |      99 |          0,86 |         0,02444126 |                     580,0 |
+
+Fonte: `results/paper_table_semantic_class_summary.csv`.
+
+![Figura 16 – Visão geral das classes semânticas](results/paper_figures/fig_semantic_class_overview.png)
+
+![Figura 17 – Evolução mensal das classes semânticas](results/paper_figures/fig_semantic_monthly_stacked_area.png)
+
+![Figura 18 – Distribuição de valor por classe semântica](results/paper_figures/fig_semantic_value_boxplot_log.png)
+
+![Figura 19 – Assinatura semântica por endereço (top atividade)](results/paper_figures/fig_semantic_address_signature_heatmap.png)
+
+**Interpretação semântica:** a predominância de fan-out em contagem sugere forte padrão de dispersão de arestas; por outro lado, funding concentra o maior volume total em BTC. A coexistência de classes com poucos eventos, mas alta materialidade (funding/consolidation), reforça a necessidade de priorizar análise por semântica e valor conjuntamente, evitando leitura apenas por frequência de arestas.
+
+### 2.14 Detecção de comunidades no tempo (Louvain, Leiden e Infomap)
+
+Para avançar da leitura de arestas isoladas para células operacionais recorrentes, foi aplicada detecção de comunidades por snapshots trimestrais da rede, com três algoritmos complementares: Louvain, Leiden e Infomap. Em seguida, foi calculada a estabilidade entre períodos com sobreposição de Jaccard, permitindo distinguir comunidades persistentes de trilhas transitórias com semântica de lavagem.
+
+### 15.1 Fundamentação dos algoritmos
+
+#### 15.1.1 Louvain
+
+O Louvain é um método guloso de otimização de modularidade. A função objetivo busca maximizar a diferença entre a densidade observada de arestas intracomunidade e a densidade esperada sob um modelo nulo. Em forma simplificada:
+
+$$
+Q = \frac{1}{2m}\sum_{ij}\Big(A_{ij} - \frac{k_i k_j}{2m}\Big)\,\delta(c_i,c_j)
+$$
+
+em que $A_{ij}$ representa o peso entre nós $i$ e $j$, $k_i$ e $k_j$ são graus ponderados, $m$ é o peso total da rede, e $\delta(c_i,c_j)$ vale 1 quando os nós estão na mesma comunidade.
+
+O algoritmo opera em duas fases iterativas:
+
+1. **Movimento local:** cada nó é movido para a comunidade vizinha que mais aumenta $Q$.
+2. **Agregação:** comunidades encontradas viram supernós, formando uma rede reduzida.
+
+Esse ciclo repete até não haver ganho de modularidade. No contexto forense, a principal vantagem é a escalabilidade para grandes volumes de transações. A limitação clássica é o **resolution limit**: comunidades pequenas, porém relevantes investigativamente, podem ser absorvidas por grupos maiores (BLONDEL et al., 2008).
+
+#### 15.1.2 Leiden
+
+O Leiden mantém a lógica de maximização de modularidade, mas introduz um estágio explícito de refinamento interno das comunidades antes da agregação. Em termos práticos, o fluxo é:
+
+1. movimento local de nós;
+2. refinamento da partição para garantir coesão interna;
+3. agregação da rede refinada.
+
+Essa diferença reduz o risco de comunidades desconectadas internamente (problema possível em algumas partições de Louvain) e tende a aumentar robustez quando se exige consistência estrutural. Para investigação de células operacionais, essa propriedade é útil porque diminui artefatos de agrupamento que podem inflar falsos vínculos (TRAAG; WALTMAN; VAN ECK, 2019).
+
+#### 15.1.3 Infomap
+
+O Infomap não otimiza modularidade; ele minimiza comprimento de descrição de fluxos em random walk (Map Equation). A intuição é informacional: uma boa comunidade é aquela que comprime melhor trajetórias de navegação na rede porque mantém o fluxo “preso” por mais tempo dentro de módulos.
+
+Isso torna o método particularmente sensível a estruturas de passagem, roteamento e intermediação. Em redes financeiras, tende a separar mais subgrupos funcionais (por exemplo, cadeias de repasse), frequentemente resultando em maior contagem de comunidades do que métodos baseados em modularidade (ROSVALL; BERGSTROM, 2008).
+
+#### 15.1.4 Implicação metodológica para blockchain forensics
+
+No presente estudo, os três algoritmos foram aplicados sobre snapshots trimestrais e comparados pela estabilidade temporal (Jaccard entre períodos) e pela tipologia semântica das arestas internas. A combinação dos métodos reduz viés de algoritmo único:
+
+- Louvain e Leiden fornecem referência estrutural por modularidade;
+- Infomap oferece sensibilidade adicional a padrões de fluxo/transição.
+
+Essa triangulação melhora a capacidade de separar: (a) agrupamentos possivelmente persistentes; (b) trilhas de curta duração com perfil de circulação/ofuscação.
+
+### 15.2 Resultado comparativo no recorte analisado
+
+Foram analisados **8 períodos trimestrais válidos** (com mínimo de arestas por janela). Os três algoritmos convergiram em tendência macro semelhante: crescimento de fragmentação comunitária entre 2019–2020 e recomposição em 2022Q1 com mega-comunidade dominante.
+
+Tabela 12 – Comparativo sintético de Louvain, Leiden e Infomap no tempo.
+
+| Algoritmo | Faixa de comunidades por período | Maior comunidade observada | Faixa de modularidade |
+| --------- | -------------------------------: | -------------------------: | --------------------: |
+| Louvain   |                           2 a 14 |                    303 nós |       0,0764 a 0,8010 |
+| Leiden    |                           2 a 14 |                    299 nós |       0,0764 a 0,8010 |
+| Infomap   |                           2 a 16 |                    285 nós |       0,0748 a 0,7995 |
+
+Fonte: `results/community_period_summary.csv`.
+
+![Figura 20 – Comunidades por período: Louvain, Leiden e Infomap](results/paper_figures/fig_community_count_over_time_algorithms.png)
+
+**Leitura da Figura 20 (detalhada):** Louvain e Leiden produziram trajetórias muito próximas no miolo temporal (2019Q2–2020Q3), com divergência mais visível em 2022Q1 (4 comunidades em Louvain vs 5 em Leiden), sugerindo que o refinamento do Leiden preservou ao menos um subbloco adicional. O Infomap apresentou maior sensibilidade de segmentação na maior parte dos períodos (até 16 comunidades), consistente com sua natureza orientada a fluxo. Em 2022Q1, todos os métodos evidenciaram concentração estrutural: apesar de diferenças de granularidade, emergiu uma comunidade principal de grande porte (303 nós no Louvain, 299 no Leiden, 285 no Infomap).
+
+![Figura 21 – Estabilidade temporal por Jaccard (transições entre períodos)](results/paper_figures/fig_community_stability_jaccard.png)
+
+**Leitura da Figura 21 (detalhada):** as distribuições de Jaccard concentraram-se em valores baixos (medianas próximas de ~0,09 e teto observado em torno de 0,25 para Louvain/Leiden e ~0,20 para Infomap no recorte agregado do boxplot), o que indica baixa retenção de composição de nós de um trimestre para outro. Em linguagem operacional, a topologia comunitária mostrou maior evidência de recombinação e trânsito de membros do que de persistência rígida de células.
+
+### 15.3 Células estáveis vs trilhas transitórias de lavagem
+
+A tipologia de tracks combinou: (i) persistência temporal, (ii) estabilidade por Jaccard e (iii) razão média de semântica de lavagem intracomunidade (classes pass_through, fan_out, peeling_chain e consolidation). No recorte atual, não emergiram tracks classificados como `stable_operator_cell`; predominaram `transient_laundering_path` e `mixed_or_uncertain`.
+
+Tabela 13 – Tipologia de tracks por algoritmo.
+
+| Algoritmo | Transient laundering path | Mixed/uncertain | Stable operator cell |
+| --------- | ------------------------: | --------------: | -------------------: |
+| Louvain   |                        58 |              12 |                    0 |
+| Leiden    |                        59 |              12 |                    0 |
+| Infomap   |                        62 |              26 |                    0 |
+
+Fonte: `results/paper_table_community_typology_summary.csv`.
+
+![Figura 22 – Distribuição da tipologia por algoritmo](results/paper_figures/fig_community_typology_by_algorithm.png)
+
+![Figura 23 – Persistência temporal vs razão de semântica de lavagem](results/paper_figures/fig_community_persistence_vs_laundering.png)
+
+**Síntese interpretativa:** no escopo deste dataset, os algoritmos apontam um ecossistema mais compatível com caminhos transitórios de circulação/ofuscação do que com células estáveis de operador. Esse achado não exclui coordenação real fora da janela observada; ele delimita, com base empírica, que a continuidade estrutural detectável on-chain foi fraca nas transições trimestrais analisadas.
+
+## 3. Conclusão
+
+Com base no pipeline reprodutível aplicado ao recorte de endereços associados a GRU, FSB e SVR, conclui-se que a blockchain forensics fornece evidência técnica robusta para priorização investigativa, sobretudo quando combina análise estrutural de rede, temporalidade operacional e leitura semântica das transações. Os resultados confirmam concentração de relevância em poucos nós, janelas temporais de alta intensidade e predominância de trajetórias comunitárias transitórias, com baixa persistência intertrimestral.
+
+Os objetivos propostos foram atendidos no escopo delimitado: a base foi consolidada e enriquecida, o grafo foi modelado com métricas centrais, os fluxos foram quantificados em múltiplas referências de valor e os achados foram classificados por níveis de evidência para reduzir sobreatribuição. Em paralelo, as análises complementares (ransomware/Conti, OP_RETURN, atribuição pública e mixer pivot) reforçaram a utilidade do método para triagem e geração de hipóteses, mantendo prudência inferencial onde não houve interseção observável.
+
+Em termos de resposta ao problema de pesquisa, a inferência de padrões operacionais é viável e útil, desde que acompanhada de cautela epistemológica, rastreabilidade metodológica e triangulação com fontes externas. Como limitações, permanecem os vieses inerentes a dados públicos on-chain, a ausência de metadados off-chain e a impossibilidade de equivaler endereço a identidade civil sem evidência adicional. Para trabalhos futuros, recomenda-se ampliar a correlação com dados de exchanges, sanções e IOCs, além de testar robustez intercadeias e modelos probabilísticos de confiança atributiva.
+
 ## Referências
 
 - ABNT, ASSOCIAÇÃO BRASILEIRA DE NORMAS TÉCNICAS. NBR 6023: informação e documentação: referências: elaboração. Rio de Janeiro, 2002.
 - ABNT, ASSOCIAÇÃO BRASILEIRA DE NORMAS TÉCNICAS. NBR 6028: resumo: elaboração. Rio de Janeiro, 2002.
 - ABNT, ASSOCIAÇÃO BRASILEIRA DE NORMAS TÉCNICAS. NBR 10520: citações: elaboração. Rio de Janeiro, 2002.
 - ABNT, ASSOCIAÇÃO BRASILEIRA DE NORMAS TÉCNICAS. NBR 14724: formatação de trabalhos acadêmicos. Rio de Janeiro, 2002.
+- BLONDEL, Vincent D. et al. Fast unfolding of communities in large networks. Journal of Statistical Mechanics: Theory and Experiment, v. 2008, n. 10, P10008, 2008. Disponível em: https://doi.org/10.1088/1742-5468/2008/10/P10008. Acesso em: 30 ago. 2026.
 - CAPOZUCCA, Andrea et al. Bitcoin Battle: Burning Bitcoin for Geopolitical Fun and Profit. Repositório de pesquisa. Disponível em: https://github.com/andreacapozucca/btc-battle. Acesso em: 20 ago. 2026.
+- ROSVALL, Martin; BERGSTROM, Carl T. Maps of random walks on complex networks reveal community structure. Proceedings of the National Academy of Sciences, v. 105, n. 4, p. 1118-1123, 2008. Disponível em: https://doi.org/10.1073/pnas.0706851105. Acesso em: 30 ago. 2026.
 - RID, Thomas; BUCHANAN, Ben. Attributing Cyber Attacks. Journal of Strategic Studies, v. 38, n. 1-2, p. 4-37, 2015/2018.
+- TRAAG, Vincent A.; WALTMAN, Ludo; VAN ECK, Nees Jan. From Louvain to Leiden: guaranteeing well-connected communities. Scientific Reports, v. 9, n. 1, p. 5233, 2019. Disponível em: https://doi.org/10.1038/s41598-019-41695-z. Acesso em: 30 ago. 2026.
 - UNITED STATES. Office of the Director of National Intelligence (ODNI). Assessing Russian Activities and Intentions in Recent US Elections. ICA 2017-01D. Washington, D.C., 2017. Disponível em: https://www.dni.gov/files/documents/ICA_2017_01.pdf. Acesso em: 20 ago. 2026.
 - UNITED STATES OF AMERICA. Department of Justice. Indictment: United States v. Viktor Borisovich Netyksho et al. Case 1:18-cr-00215-ABJ. Washington, D.C., 2018. Disponível em: https://www.justice.gov/file/1080281/download. Acesso em: 20 ago. 2026.
 - UNITED STATES. Congress. Senate Select Committee on Intelligence. Report on Russian Active Measures Campaigns and Interference in the 2016 U.S. Election – Volume 5. Washington, D.C., 2020. Disponível em: https://www.intelligence.senate.gov/2020/08/18/publications-report-select-committee-intelligence-united-states-senate-russian-active-measures/. Acesso em: 20 ago. 2026.

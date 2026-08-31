@@ -1,0 +1,4 @@
+campaign_phase,phase_windows,total_days,total_txs,pct_days,pct_txs
+baseline,101,2188,185,94.92,4.52
+escalation,38,40,145,1.74,3.54
+peak_campaign,75,77,3765,3.34,91.94

@@ -7,3 +7,6 @@ scikit-learn
 requests
 jupyter
 ipykernel
+python-igraph
+leidenalg
+infomap
