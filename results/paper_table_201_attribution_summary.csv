@@ -1,0 +1,10 @@
+metric,value,pct_of_nodes
+total_nodes,855,100.0
+strong_public_attribution,313,36.61
+external_attribution,0,0.0
+mixer_direct_exposure,0,0.0
+mixer_1hop_exposure,0,0.0
+mixer_expanded_exposure,0,0.0
+confidence_high,0,0.0
+confidence_medium,0,0.0
+confidence_low,855,100.0

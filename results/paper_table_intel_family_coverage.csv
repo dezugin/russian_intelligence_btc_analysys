@@ -1,0 +1,9 @@
+tag_family,feed_origin,unique_addresses,tagged_rows
+exchange,graphsense_tagpack,336621,336621
+coinjoin,graphsense_tagpack,36550,36550
+ransomware,graphsense_tagpack,14635,14635
+user,graphsense_tagpack,404,404
+ransomware,ransomwhere_api,103,103
+mixing_service,graphsense_tagpack,47,47
+mixer,ofac_sdn_csv,13,13
+paper_observed,local_paper_extraction,7,7

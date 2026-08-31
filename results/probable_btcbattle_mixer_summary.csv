@@ -1,0 +1,8 @@
+source_name,tag_type,tag_label,mixer_addresses,appears_in_btc_battle_pdf
+samourai.yaml,samourai,Samourai Wallet,36548,0
+blender_io.yaml,blender_io,Blender.io,45,0
+walletexplorer.yaml,service_cluster,HelixMixer,35,0
+ofac_sdn_mixer_keyword_scan,ofac_mixer_extraction,OFAC mixer-related address,13,0
+sinbad_io.yaml,sinbad_io,sinbad.io,2,0
+wasabi_collector.yaml,wasabi,Wasabi Fee,2,0
+coinjoin_bounty.yaml,coinjoin_bounty,Coinjoin Bounty,1,0
